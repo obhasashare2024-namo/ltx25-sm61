@@ -35,3 +35,10 @@ python3 -u run_ltx25_e2e.py \
   - Loop 1 (`seed=42`): `595K` MP4, `565K` WAV (`3.01s`, `rms=0.01921`, `peak=0.14410`).
   - Loop 2 (`seed=43`): `647K` MP4, `565K` WAV (`3.01s`, `rms=0.02139`, `peak=0.17648`).
   - Loop 3 (`seed=44`): `524K` MP4, `565K` WAV (`3.01s`, `rms=0.02184`, `peak=0.15820`).
+
+---
+
+## Contributors & Acknowledgments
+
+- **[obhasashare2024-namo](https://github.com/obhasashare2024-namo)** — Project Lead & Maintainer
+- **Google Gemini & Anthropic Claude** — AI Engineering Collaborators (`Co-authored-by: Gemini`, `Co-authored-by: Claude`)
